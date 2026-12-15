@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>مكتبتي | طلب كتاب</title><link rel="stylesheet" href="css/style.css"><script src="js/script.js" defer></script></head>
+<body><header class="site-header"><div class="container header-content"><a class="logo" href="index.html">مكتبتي</a><nav class="main-nav" aria-label="القائمة الرئيسية"><a href="index.html">الرئيسية</a><a href="books.html">الكتب</a><a class="active" href="order.html">طلب كتاب</a><a href="contact.html">تواصل معنا</a></nav></div></header>
+<main class="container section narrow-content"><p class="eyebrow">طلب كتاب</p><h1>نموذج طلب كتاب</h1><p class="intro">أدخل بياناتك واختر الكتاب الذي تريد طلبه.</p>
+<form id="orderForm" class="site-form" novalidate>
+<div class="form-group"><label for="customerName">الاسم الكامل</label><input type="text" id="customerName" name="customerName" placeholder="اكتب اسمك" required><small class="error-text" id="nameError"></small></div>
+<div class="form-group"><label for="customerEmail">البريد الإلكتروني</label><input type="email" id="customerEmail" name="customerEmail" placeholder="name@example.com" required><small class="error-text" id="emailError"></small></div>
+<div class="form-group"><label for="bookChoice">اختر الكتاب</label><select id="bookChoice" name="bookChoice" required><option value="">-- اختر كتاباً --</option><option value="رحلة القراءة">رحلة القراءة</option><option value="خطوة للأمام">خطوة للأمام</option><option value="عالم المعرفة">عالم المعرفة</option><option value="أفكار صغيرة">أفكار صغيرة</option></select></div>
+<fieldset class="form-group"><legend>طريقة الاستلام</legend><label class="choice"><input type="radio" name="delivery" value="استلام من المكتبة" required> استلام من المكتبة</label><label class="choice"><input type="radio" name="delivery" value="توصيل"> توصيل</label></fieldset>
+<div class="form-group"><label class="choice"><input type="checkbox" id="agree" required> أؤكد أن البيانات المدخلة صحيحة.</label></div>
+<div class="form-group"><label for="orderNotes">ملاحظات إضافية</label><textarea id="orderNotes" name="orderNotes" rows="4" placeholder="اكتب ملاحظاتك هنا"></textarea></div>
+<button class="button" type="submit">إرسال الطلب</button><p id="orderMessage" class="form-message" role="status"></p></form></main>
+<footer class="site-footer"><div class="container"><p>© 2026 مكتبتي - مشروع مساق برمجة ويب 1</p></div></footer></body></html>

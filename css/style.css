@@ -1,0 +1,27 @@
+:root{--main-color:#315b4c;--dark-color:#203d33;--light-color:#f3f6f3;--text-color:#26332d;--muted-color:#68756e;--white-color:#fff;--border-color:#dce5df}
+*{box-sizing:border-box}body{margin:0;font-family:Tahoma,Arial,sans-serif;background:#fff;color:var(--text-color);line-height:1.8}
+.container{width:min(1100px,92%);margin:0 auto}.site-header{background:#fff;border-bottom:1px solid var(--border-color)}
+.header-content{min-height:75px;display:flex;justify-content:space-between;align-items:center;gap:16px}.logo{color:var(--main-color);font-size:26px;font-weight:bold;text-decoration:none}
+.main-nav{display:flex;flex-wrap:wrap;gap:8px}.main-nav a{color:var(--text-color);text-decoration:none;padding:8px 12px;border-radius:6px}.main-nav a:hover,.main-nav a.active{color:#fff;background:var(--main-color)}
+.hero{background:var(--light-color);padding:55px 0}.hero-content{display:flex;align-items:center;justify-content:space-between;gap:35px}.hero-content>div{flex:1}.hero-content img{width:240px;max-width:40%}
+h1,h2,h3{line-height:1.4}h1{font-size:36px;margin:5px 0 12px}h2{font-size:25px}.eyebrow{color:var(--main-color);font-weight:bold;margin-bottom:4px}
+.button,.small-button{display:inline-block;background:var(--main-color);color:#fff;text-decoration:none;border:0;border-radius:7px;padding:10px 20px;font:inherit;cursor:pointer}.button:hover,.small-button:hover{background:var(--dark-color)}
+.section{padding:45px 0}.section-heading{margin-bottom:22px}.category-grid,.book-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.category-card,.book-card{border:1px solid var(--border-color);border-radius:10px;padding:20px;background:#fff}.category-card h3{color:var(--main-color);margin-top:0}
+.soft-section{background:var(--light-color)}.about-preview{max-width:800px}.text-link{color:var(--main-color);font-weight:bold}
+.book-grid{grid-template-columns:repeat(4,1fr)}.book-card{padding:14px;transition:box-shadow .2s,transform .2s}.book-card:hover{transform:translateY(-4px);box-shadow:0 8px 22px #0001}
+.book-card img{display:block;width:100%;height:190px;object-fit:contain;background:var(--light-color);border-radius:7px}.book-info h2{font-size:19px;margin-bottom:4px}.book-info p{margin:4px 0;color:var(--muted-color)}
+.price{display:flex;align-items:center;gap:10px}.price del{color:#888;font-size:14px}.price strong{color:#c0392b;font-size:19px}.small-button{padding:6px 13px;margin-top:8px;font-size:14px}
+.search-box{max-width:450px;margin:20px 0 28px}.search-box label,.form-group>label,.form-group legend{display:block;font-weight:bold;margin-bottom:7px}
+input,select,textarea{width:100%;padding:11px;border:1px solid var(--border-color);border-radius:6px;font:inherit;background:#fff}input:focus,select:focus,textarea:focus{outline:2px solid #a9c7b8;border-color:var(--main-color)}
+.table-wrap{overflow-x:auto}table{width:100%;border-collapse:collapse;margin-top:15px}th,td{border:1px solid var(--border-color);padding:10px;text-align:right}th{background:var(--light-color)}
+.narrow-content{max-width:720px}.intro{color:var(--muted-color)}.site-form{background:var(--light-color);padding:24px;border-radius:10px;margin-top:22px}.form-group{margin-bottom:17px}
+fieldset.form-group{border:1px solid var(--border-color);border-radius:7px;padding:12px}.choice{display:flex;align-items:center;gap:8px;margin:7px 0}.choice input{width:auto}
+.error-text{color:#b3261e;display:block;min-height:20px}.form-message{color:var(--main-color);font-weight:bold}.contact-details{margin-top:20px}
+.site-footer{background:var(--dark-color);color:#fff;padding:14px 0;text-align:center;margin-top:25px}.site-footer p{margin:0}[hidden]{display:none!important}
+.offers{background:linear-gradient(135deg,#315b4c,#203d33);color:#fff;text-align:center;padding:35px 20px;margin:30px auto;border-radius:12px;width:92%}.offers p:first-child{color:#f2d69b;font-weight:bold}.offers .button{background:#e7d2a5;color:#203d33}
+.price-section{margin-top:60px;margin-bottom:50px}.price-table{width:100%;border-collapse:separate;border-spacing:0;overflow:hidden;border-radius:12px;background:#fff;box-shadow:0 5px 20px #0001}
+.price-table th{background:#315b4c;color:#fff;padding:18px 12px}.price-table td{padding:17px 12px;text-align:center;border-bottom:1px solid #eee8dc;color:#444}.price-table tbody tr:hover{background:#f5f1e8}.price-table td a{color:#315b4c;font-weight:bold;text-decoration:none}.price-table td a:hover{color:#b28a45;text-decoration:underline}
+html{scroll-behavior:smooth}.book-card{scroll-margin-top:25px}
+@media(max-width:800px){.book-grid{grid-template-columns:repeat(2,1fr)}.category-grid{grid-template-columns:1fr 1fr}}
+@media(max-width:600px){.header-content,.hero-content{flex-direction:column;align-items:stretch;padding:12px 0}.main-nav{justify-content:center}.hero-content img{max-width:65%;align-self:center}h1{font-size:29px}.book-grid,.category-grid{grid-template-columns:1fr}.site-form{padding:16px}.price-table th,.price-table td{padding:12px 6px;font-size:12px}}
